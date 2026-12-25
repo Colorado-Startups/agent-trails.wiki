@@ -1,12 +1,12 @@
-# Agent Trails
+# Codysseus
 
 | Topic | Link |
 | --- | --- |
-| Repository | [Colorado-Startups/agent-trails](https://github.com/Colorado-Startups/agent-trails) |
+| Repository | [Colorado-Startups/codysseus](https://github.com/Colorado-Startups/codysseus) |
 | Purpose | Offline catalog preview, evidence-bound model ranking, and reversible desktop routing CLI for Devin ACP and OpenCode Desktop. Apache-2.0. |
-| Project Board | [Agent Trails (#51)](https://github.com/orgs/Colorado-Startups/projects/51) |
-| Issues | [Bug reports & quick fixes](https://github.com/Colorado-Startups/agent-trails/issues) |
-| Discussions | [Public Discussions](https://github.com/Colorado-Startups/agent-trails/discussions) |
+| Project Board | [Codysseus (#51)](https://github.com/orgs/Colorado-Startups/projects/51) |
+| Issues | [Bug reports & quick fixes](https://github.com/Colorado-Startups/codysseus/issues) |
+| Discussions | [Public Discussions](https://github.com/Colorado-Startups/codysseus/discussions) |
 
 ## Work Tracking
 
